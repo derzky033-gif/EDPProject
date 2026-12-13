@@ -1,0 +1,14 @@
+# Visual Studio user files and caches
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+
+# Local database and generated QR codes (contain personal data)
+*.accdb
+QRCodes/
